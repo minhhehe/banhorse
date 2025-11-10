@@ -1,0 +1,31 @@
+[
+  {
+    "Author": "AtheneImeris",
+    "Name": "BANHorse",
+    "InternalName": "MareSynchronos",
+    "AssemblyVersion": "1.13.1.2",
+    "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically. Only used in BAN server, not for public use.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Penumbra-Sync/client",
+    "Tags": [
+      "customization",
+      "penumbra",
+      "glamourer",
+      "synchronization",
+      "multiplayer"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Penumbra-Sync/client/main/MareSynchronos/images/icon.png",
+    "Punchline": "Let others see you as you see yourself.",
+    "Changelog": "Initial release with Penumbra and Glamourer synchronization support",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/minhhehe/BAN-Mare-Server/releases/download/mare/1.13.1.2.zip",
+    "DownloadLinkUpdate": "https://github.com/minhhehe/BAN-Mare-Server/releases/download/mare/1.13.1.2.zip",
+    "DownloadLinkTesting": "https://github.com/minhhehe/BAN-Mare-Server/releases/download/mare/1.13.1.2.zip"
+  }
+]
+
